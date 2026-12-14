@@ -1,0 +1,5 @@
+{"name":"survival-zone","version":"1.0.0","description":"Survival Zone battle royale","main":"main.js","author":"you",
+"scripts":{"start":"electron .","win":"electron-builder --win portable","mac":"electron-builder --mac","linux":"electron-builder --linux AppImage"},
+"build":{"appId":"com.survivalzone.game","productName":"Survival Zone","files":["main.js","www/**"],"win":{"target":"portable"}},
+"devDependencies":{"electron":"^31.0.0","electron-builder":"^24.13.3"},
+"dependencies":{"@capacitor/core":"^6.1.0","@capacitor/android":"^6.1.0","@capacitor/cli":"^6.1.0"}}
